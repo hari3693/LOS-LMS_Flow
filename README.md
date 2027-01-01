@@ -739,7 +739,7 @@ Customer B:
 
 At the end of the banking business day, scheduled processes run.
 
-Examples:
+Examples:  
 
 - Interest accrual.
 - Overdue calculation.
